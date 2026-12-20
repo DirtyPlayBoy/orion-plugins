@@ -1,5 +1,10 @@
 # OrionPlugins
 
+<p align="center">
+<a href="https://github.com/DirtyPlayBoy/orion-plugins/actions"><img src="https://img.shields.io/github/actions/workflow/status/DirtyPlayBoy/orion-plugins/release-examples.yml?style=flat-square&label=release" alt="release"></a> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="MIT">
+</p>
+
+
 SDK, CLI и примеры плагинов для **Orion**.
 
 | | |
@@ -26,7 +31,7 @@ orion-plugin submit ./my-tool --repo You/my-tool
 
 В Orion без CLI: **Плагины → Каталог → Hello Orion → Установить пример**, затем клик по tool ▶.
 
-## Architecture
+## Архитектура
 
 ```
 Orion backend ──spawn──► plugin process
@@ -37,6 +42,6 @@ Orion backend ──spawn──► plugin process
 
 Tools appear as `plugin__<id>__<tool>`. Host pages unlock via `[[ui.contributions]]` + `host_page`.
 
-## License
+## Лицензия
 
 MIT
